@@ -131,7 +131,13 @@ plotly
 
 ## 📸 Dashboard Preview
 
+<img width="1175" height="543" alt="image" src="https://github.com/user-attachments/assets/a00c6e9d-b567-4381-87d0-2eb24627f3fc" />
 
+<img width="1181" height="521" alt="image" src="https://github.com/user-attachments/assets/2d1dcb3b-808d-4e43-9adc-a5b1102301b5" />
+
+<img width="1131" height="547" alt="image" src="https://github.com/user-attachments/assets/787149eb-381b-488b-aea6-4e728c486474" />
+
+<img width="1096" height="539" alt="image" src="https://github.com/user-attachments/assets/c3783119-bcc7-454d-a505-f8fa7d684545" />
 
 
 ## 👨‍💻 Author
